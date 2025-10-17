@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cursor / IDE / настройки
+.vscode/
+.idea/
+*.cursor/
+.cursorignore
+
+# Логи, временные файлы
+*.log
+*.tmp
+tmp/
+*.swp
